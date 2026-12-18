@@ -91,10 +91,12 @@ jobs:
             org.opencontainers.image.title=lavinmq
             org.opencontainers.image.description=LavinMQ with safe default credentials
             org.opencontainers.image.version=${{ steps.version.outputs.lavinmq }}
+            io.artifacthub.package.logo-url=https://raw.githubusercontent.com/cloudamqp/lavinmq/ace796135efcd423dcb5e9d8f7127e5aa454f9fa/static/img/favicon.png
           annotations: |
             org.opencontainers.image.title=lavinmq
             org.opencontainers.image.description=LavinMQ with safe default credentials
             org.opencontainers.image.version=${{ steps.version.outputs.lavinmq }}
+            io.artifacthub.package.logo-url=https://raw.githubusercontent.com/cloudamqp/lavinmq/ace796135efcd423dcb5e9d8f7127e5aa454f9fa/static/img/favicon.png
 
       - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
