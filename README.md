@@ -100,7 +100,8 @@ volumes:
 | `latest` | Last build of `main`. |
 | `2.12.1` | LavinMQ version in the `Dockerfile`, built from `main`. |
 | `sha-<commit>` | Exact commit. |
-| `X.Y.Z` | Git tag `vX.Y.Z` of this repo. |
+
+The image version always matches the LavinMQ version in the `Dockerfile`, in the tag, the `org.opencontainers.image.version` label, and the manifest and index annotations.
 
 Images are built for `linux/amd64` and `linux/arm64`, with SBOM and provenance attached.
 
